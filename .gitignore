@@ -1,0 +1,8 @@
+# 数据持久化目录（运行时生成）
+data/
+
+# 环境变量（含密码，不入版本库）
+.env
+
+# reference
+weixin-articles
